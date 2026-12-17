@@ -1,0 +1,6 @@
+{
+  "name": "Ms. Ruby's Cafe & Tea Salon",
+  "description": "An exclusive traditional English tea salon with warm Louisiana hospitality in Zachary, Louisiana. Featuring curated afternoon tea services, loose-leaf blends, patisserie, and private salon gatherings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
